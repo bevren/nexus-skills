@@ -1,0 +1,7 @@
+{
+  "req_hash": "c402e297f15ce12f",
+  "installed_at": 1786041889.4161055,
+  "packages": [
+    "pypdf==4.3.1"
+  ]
+}
